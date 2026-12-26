@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudySpark — Learn Smarter</title>
+<meta name="description" content="Free study notes, quick quizzes and revision tools for Classes 9–12.">
+<style>
+:root{--bg:#0a1020;--panel:#111b31;--panel2:#17243e;--text:#f3f6ff;--muted:#aab6d0;--cyan:#58e1e8;--violet:#9b8cff;--line:#263653}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#25235a 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial}
+a{color:inherit;text-decoration:none}.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:#0a1020eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);z-index:5}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;font-size:1.25rem;letter-spacing:.2px}.brand b{color:var(--cyan)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.93rem}
+.btn{border:0;border-radius:12px;padding:11px 17px;background:linear-gradient(110deg,var(--cyan),#9c8cff);color:#08101e;font-weight:800;cursor:pointer;display:inline-block}
+.hero{padding:76px 0 54px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:1.8px;text-transform:uppercase;font-size:.75rem}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.04;margin:14px 0 18px;letter-spacing:-2px}.gradient{background:linear-gradient(90deg,var(--cyan),var(--violet));color:transparent;background-clip:text}
+.lead{color:var(--muted);font-size:1.1rem;max-width:610px}.hero-card,.card{background:linear-gradient(145deg,#162541,#10192c);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 18px 50px #0003}
+.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}.stat{padding:15px;background:#ffffff08;border:1px solid var(--line);border-radius:14px}.stat strong{display:block;font-size:1.35rem;color:var(--cyan)}
+section{padding:40px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}h2{font-size:1.8rem;margin:0} .sub{color:var(--muted);margin:5px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card h3{margin:8px 0}.card p{color:var(--muted);margin:0 0 15px}.tag{font-size:.75rem;color:var(--cyan);font-weight:800}.icon{font-size:1.7rem}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.select,input{background:#0c1528;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:11px 13px;font:inherit}
+.quizbox{background:#111b31;border:1px solid var(--line);border-radius:20px;padding:22px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.answer{background:#182642;border:1px solid #304363;border-radius:12px;padding:12px;text-align:left;color:var(--text);cursor:pointer}.answer:hover{border-color:var(--cyan)}.feedback{min-height:28px;color:var(--cyan);font-weight:700}
+.note-list{display:grid;gap:10px}.note{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;background:#111b31;border:1px solid var(--line);border-radius:13px}.note small{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem}.notice{background:#1b2945;border:1px solid #3c4d70;border-radius:14px;padding:14px;color:#cbd6ee}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.grid{grid-template-columns:1fr}.navlinks{display:none}.answers{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}}
+</style></head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">✦ Study<b>Spark</b></a><div class="navlinks"><a href="#classes">Classes</a><a href="#notes">Notes</a><a href="#quiz">Quiz</a><a href="#about">About</a></div><a class="btn" href="#quiz">Try a quiz</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<div><div class="eyebrow">Your free study companion</div><h1>Learn smarter.<br><span class="gradient">Score stronger.</span></h1><p class="lead">Simple revision resources, quick practice quizzes and focused study tools for Classes 9–12. Start learning for free, at your own pace.</p><div class="controls"><a class="btn" href="#classes">Explore classes →</a><a class="btn" style="background:#1a2945;color:var(--text);border:1px solid var(--line)" href="#notes">Browse notes</a></div></div>
+<div class="hero-card"><div class="eyebrow">Small steps. Big progress.</div><h2 style="margin:8px 0">Your next study session starts here.</h2><p class="sub">Pick a class, revise one topic and test what you remember.</p><div class="statgrid"><div class="stat"><strong>4</strong><span>Class levels</span></div><div class="stat"><strong>Free</strong><span>To get started</span></div><div class="stat"><strong>5 min</strong><span>Quick practice</span></div><div class="stat"><strong>Daily</strong><span>Revision habit</span></div></div></div>
+</section>
+<section id="classes"><div class="sectionhead"><div><div class="eyebrow">Choose your level</div><h2>Explore by class</h2><p class="sub">Choose a class to see the starter resources.</p></div></div><div class="grid">
+<div class="card"><div class="icon">📘</div><div class="tag">FOUNDATION</div><h3>Class 9</h3><p>Build strong basics with clear explanations and practice.</p><button class="btn" onclick="chooseClass(9)">Select Class 9</button></div>
+<div class="card"><div class="icon">📗</div><div class="tag">FOUNDATION</div><h3>Class 10</h3><p>Revise key concepts and prepare with short tests.</p><button class="btn" onclick="chooseClass(10)">Select Class 10</button></div>
+<div class="card"><div class="icon">📙</div><div class="tag">SENIOR SCHOOL</div><h3>Class 11</h3><p>Strengthen subject knowledge and stay consistent.</p><button class="btn" onclick="chooseClass(11)">Select Class 11</button></div>
+<div class="card"><div class="icon">📕</div><div class="tag">BOARD PREP</div><h3>Class 12</h3><p>Focus on revision, board-style questions and mock practice.</p><button class="btn" onclick="chooseClass(12)">Select Class 12</button></div>
+<div class="card"><div class="icon">🧠</div><div class="tag">PRACTICE</div><h3>Daily Quiz</h3><p>Check your understanding with quick multiple-choice questions.</p><a class="btn" href="#quiz">Start quiz</a></div>
+<div class="card"><div class="icon">🗓️</div><div class="tag">PLANNING</div><h3>Study routine</h3><p>Set a small daily target and build a steady revision habit.</p><a class="btn" href="#planner">Make a plan</a></div>
+</div><p id="classMessage" class="notice" style="display:none;margin-top:16px"></p></section>
+<section id="notes"><div class="sectionhead"><div><div class="eyebrow">Revision library</div><h2>Starter notes</h2><p class="sub">Sample resource cards — add your own original notes before publishing.</p></div></div>
+<div class="controls"><select id="classFilter" onchange="filterNotes()"><option value="all">All classes</option><option>9</option><option>10</option><option>11</option><option>12</option></select><input id="searchNotes" placeholder="Search a topic..." oninput="filterNotes()"></div>
+<div class="note-list" id="noteList">
+<div class="note" data-class="9" data-name="science matter"><div><strong>Class 9 · Science</strong><br><small>Matter in Our Surroundings — add your summary</small></div><span class="tag">SAMPLE</span></div>
+<div class="note" data-class="10" data-name="maths real numbers"><div><strong>Class 10 · Mathematics</strong><br><small>Real Numbers — add key concepts and examples</small></div><span class="tag">SAMPLE</span></div>
+<div class="note" data-class="11" data-name="business studies management"><div><strong>Class 11 · Business Studies</strong><br><small>Nature and Significance of Management — add notes</small></div><span class="tag">SAMPLE</span></div>
+<div class="note" data-class="12" data-name="accountancy partnership"><div><strong>Class 12 · Accountancy</strong><br><small>Partnership Fundamentals — add board-focused notes</small></div><span class="tag">SAMPLE</span></div>
+</div></section>
+<section id="quiz"><div class="sectionhead"><div><div class="eyebrow">Check your learning</div><h2>Quick knowledge quiz</h2><p class="sub">Try this sample question. More questions can be added by editing the file.</p></div></div>
+<div class="quizbox"><div class="tag" id="qCount">QUESTION 1 OF 3</div><h3 id="question">Which organelle is known as the powerhouse of the cell?</h3><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="btn" id="next" onclick="nextQuestion()" style="display:none">Next question →</button><div class="sub" id="score"></div></div></section>
+<section id="planner"><div class="sectionhead"><div><div class="eyebrow">Make it consistent</div><h2>Mini study planner</h2><p class="sub">Write one realistic target for today. It stays only in this page while it is open.</p></div></div><div class="card"><label for="target">My study target</label><div class="controls"><input id="target" style="flex:1;min-width:200px" placeholder="e.g. Revise two science topics"><button class="btn" onclick="saveTarget()">Save target</button></div><p id="targetStatus" class="sub"></p></div></section>
+<section id="about"><div class="notice"><strong>About StudySpark</strong><br>StudySpark is a student learning project. Resources should be accurate, original or properly licensed, and checked against the student's current school syllabus. This starter website does not collect student accounts or payments.</div></section>
+</div></main>
+<footer><div class="wrap">© 2026 StudySpark · Built for learning. <br>Privacy-first starter: no login, tracking, or payment collection is enabled.</div></footer>
+<script>
+function chooseClass(n){document.getElementById('classFilter').value=String(n);filterNotes();document.getElementById('classMessage').style.display='block';document.getElementById('classMessage').textContent='Class '+n+' selected. Browse the starter notes below and add syllabus-matched resources.';document.getElementById('notes').scrollIntoView({behavior:'smooth'});}
+function filterNotes(){let c=document.getElementById('classFilter').value,s=document.getElementById('searchNotes').value.toLowerCase();document.querySelectorAll('.note').forEach(n=>{n.style.display=(c==='all'||n.dataset.class===c)&&n.dataset.name.includes(s)?'flex':'none';});}
+const qs=[{q:'Which organelle is known as the powerhouse of the cell?',a:['Nucleus','Mitochondrion','Ribosome','Vacuole'],c:1,e:'Mitochondria release usable energy for the cell.'},{q:'What is the value of 12 × 8?',a:['86','92','96','108'],c:2,e:'12 multiplied by 8 equals 96.'},{q:'Which is a renewable source of energy?',a:['Coal','Petrol','Solar energy','Natural gas'],c:2,e:'Solar energy is naturally replenished.'}];let qi=0,score=0,answered=false;
+function renderQ(){let q=qs[qi];document.getElementById('qCount').textContent='QUESTION '+(qi+1)+' OF '+qs.length;document.getElementById('question').textContent=q.q;document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';answered=false;document.getElementById('answers').innerHTML='';q.a.forEach((a,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=a;b.onclick=()=>answer(i);document.getElementById('answers').appendChild(b);});document.getElementById('score').textContent='Score: '+score+'/'+qs.length;}
+function answer(i){if(answered)return;answered=true;let q=qs[qi];if(i===q.c){score++;document.getElementById('feedback').textContent='Correct! '+q.e;}else{document.getElementById('feedback').textContent='Not quite. Correct answer: '+q.a[q.c]+'. '+q.e;}document.querySelectorAll('.answer').forEach((b,j)=>{b.disabled=true;if(j===q.c)b.style.borderColor='var(--cyan)';});document.getElementById('score').textContent='Score: '+score+'/'+qs.length;document.getElementById('next').textContent=qi===qs.length-1?'See result':'Next question →';document.getElementById('next').style.display='inline-block';}
+function nextQuestion(){if(qi<qs.length-1){qi++;renderQ();}else{document.getElementById('question').textContent='Quiz complete!';document.getElementById('answers').innerHTML='';document.getElementById('feedback').textContent='You scored '+score+' out of '+qs.length+'. Keep practising!';document.getElementById('next').style.display='none';}}
+function saveTarget(){let v=document.getElementById('target').value.trim();document.getElementById('targetStatus').textContent=v?'Today’s target: '+v:'Please enter a target first.';}
+renderQ();
+</script></body></html>
